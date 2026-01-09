@@ -1,0 +1,22 @@
+name: Test AI Review
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # 복잡한 설치 과정 없이 딱 한 줄로 실행!
+      - name: AI Reviewer Action
+        uses: junw0k/ai-review@v1.0.0  # 사용자님의 저장소 경로와 태그
+        with:
+          google_api_key: ${{ secrets.GOOGLE_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
