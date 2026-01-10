@@ -3,5 +3,6 @@ def greet(name: str = "Guest") -> str:
     formatted_name = name.strip().capitalize()
     return f"Hello, {formatted_name}!"
 
-# 사용 예시
-print(greet("  alice  ")) # 출력: Hello, Alice!
+user_input = input("이름 입력하세요")
+# 사용 예시, 오류발생
+print(greet(123)) # 출력
