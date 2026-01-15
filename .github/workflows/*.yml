@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run AI Reviewer
-        uses: junw0k/ai-review@v1.0.0 # 사용자님의 액션 저장소
+        uses: junw0k/ai-review@v1.1.0 # 사용자님의 액션 저장소
         with:
           google_api_key: ${{ secrets.GOOGLE_API_KEY }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
